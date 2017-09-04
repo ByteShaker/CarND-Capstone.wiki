@@ -1,3 +1,14 @@
-1st Meeting on Monday Sept 4th:
+1st Meeting: Monday Sept 4th:
 
-test 123
+Decisions:
+
+* we'll work in groups, individuals assign tasks to themselves, there can be more people in a group 
+* we'll fork from https://github.com/ByteShaker/CarND-Capstone @byteshaker to merge the code
+* we'll meet twice per week Wed and Sat (4pm UTC). @byteshaker to send invitations for next meeting
+* we'll define tasks in wiki
+
+Actions:
+* until next meeting @all to setup development environment & run the simulator, familiarize with the code
+* @rothl to send one liner that gets the car moving
+* @all to create backlog of tasks so we can prioritise on the next meeting
+* @all to agree on the plan and deadline for the project
