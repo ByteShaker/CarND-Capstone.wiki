@@ -3,8 +3,8 @@
 Decisions:
 
 * we'll work in groups, individuals assign tasks to themselves, there can be more people in a group 
-* we'll fork from https://github.com/ByteShaker/CarND-Capstone @byteshaker to merge the code
-* we'll meet twice per week Wed and Sat (4pm UTC). @byteshaker to send invitations for next meeting
+* we'll fork from https://github.com/ByteShaker/CarND-Capstone - @byteshaker to merge the code
+* we'll meet twice per week Wed and Sat (4pm UTC) - @byteshaker to send invitations for next meeting
 * we'll define tasks in wiki
 
 Actions:
