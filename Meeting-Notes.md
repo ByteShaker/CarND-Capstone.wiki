@@ -1,3 +1,3 @@
-1st Meeting: Mo Sept 4th:
+1st Meeting on Monday Sept 4th:
 
 test 123
