@@ -8,7 +8,9 @@
 - [ ] Drive by Wire (dbw) Node
   - [ ] Subscribe to /twist_cmd
   - [ ] Steering control using PID
-        - [ ] Calculate steering angle based on CTE
+        
+***
+- [ ] Calculate steering angle based on CTE
         - [ ] Publish /vehicle/steering_cmd
         - [ ] Lane keeping test
   - [ ] Velocity control
@@ -36,3 +38,4 @@
 # System Design
 _Note: diagram doesn't have TL stuff yet_
 ![](http://i.imgur.com/vrdqnO4.png)
+***
