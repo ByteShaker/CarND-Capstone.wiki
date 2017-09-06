@@ -1,3 +1,9 @@
+Meeting: 6th Sep
+Andriy creates a pull request for first working way point follower
+Andriy provides links to the training data got from Udacity Slack channels
+Setup develop environment
+
+
 1st Meeting: Monday Sept 4th:
 
 Decisions:
