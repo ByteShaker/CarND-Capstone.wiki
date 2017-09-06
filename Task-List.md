@@ -12,14 +12,14 @@
         - [ ] Publish /vehicle/steering_cmd  
         - [ ] Lane keeping test  
   - [ ] Velocity control
-        - [ ] Calculate "throttle" and "brake" pedal position based on desired velocity
-        - [ ] Publish /vehicle/throttle_cmd or /vehicle/brake_cmd
-        - [ ] Constant velocity control test
+        - [ ] Calculate "throttle" and "brake" pedal position based on desired velocity  
+        - [ ] Publish /vehicle/throttle_cmd or /vehicle/brake_cmd  
+        - [ ] Constant velocity control test  
               - [ ] constant 5m/s  
-        - [ ] Velocity step response test
-              - [ ] from 5m/s to 0m/s  
-              - [ ] from 0m/s to 5m/s  
-  - [ ] Reset controllers when drive-by-wire system is not enabled
+        - [ ] Velocity step response test  
+              - [ ] from 5m/s to 0m/s    
+              - [ ] from 0m/s to 5m/s    
+  - [ ] Reset controllers when drive-by-wire system is not enabled  
   - [ ] Compute CTE
   - [ ] Compute steering using provided `PID` controller
   - [ ] Adjust steering using provided `YawController`
@@ -38,13 +38,13 @@
   - [ ] Adjust target linear velocity based on TL
   - [ ] Publish /final_waypoints
   - [ ] Modify DBW node to break and come to a complete stop on red light
-- [ ] Integration Test
-  - [ ] Test vehicle driving in simulator
-        - [ ] Verify vehicle can drive in simulator by following traffic light
-              - [ ] Vehicle can drive in a constant velocity 5m/s when traffic light is green
-              - [ ] Vehicle can correctly recognize red traffic light when approaching
-              - [ ] Vehicle can fully stop in front of traffic light
-        - [ ] Verify TL classifier in real world data provided by udacity
+- [ ] Integration Test  
+  - [ ] Test vehicle driving in simulator  
+        - [ ] Verify vehicle can drive in simulator by following traffic light  
+              - [ ] Vehicle can drive in a constant velocity 5m/s when traffic light is green  
+              - [ ] Vehicle can correctly recognize red traffic light when approaching  
+              - [ ] Vehicle can fully stop in front of traffic light  
+        - [ ] Verify TL classifier in real world data provided by udacity  
 
 # System Design
 _Note: diagram doesn't have TL stuff yet_
