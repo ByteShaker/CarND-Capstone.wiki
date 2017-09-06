@@ -11,7 +11,7 @@
         - [ ] Calculate steering angle based on CTE  
         - [ ] Publish /vehicle/steering_cmd  
         - [ ] Lane keeping test  
-  - [ ] Velocity control
+  - [ ] Velocity control  
         - [ ] Calculate "throttle" and "brake" pedal position based on desired velocity  
         - [ ] Publish /vehicle/throttle_cmd or /vehicle/brake_cmd  
         - [ ] Constant velocity control test  
