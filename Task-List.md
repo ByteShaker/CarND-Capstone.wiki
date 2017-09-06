@@ -7,6 +7,18 @@
   - [ ] Publish `final_waypoints`
 - [ ] Drive by Wire (dbw) Node
   - [ ] Subscribe to /twist_cmd
+  - [ ] Steering control using PID
+        - [ ] Calculate steering angle based on CTE
+        - [ ] Publish /vehicle/steering_cmd
+        - [ ] Lane keeping test
+  - [ ] Velocity control
+        - [ ] Calculate "throttle" and "brake" pedal position based on desired velocity
+        - [ ] Publish /vehicle/throttle_cmd or /vehicle/brake_cmd
+        - [ ] Constant velocity control test
+              - [ ] constant 5m/s
+        - [ ] Velocity step response test
+              - [ ] from 5m/s to 0m/s
+              - [ ] from 0m/s to 5m/s
   - [ ] Compute CTE
   - [ ] Compute steering using provided `PID` controller
   - [ ] Adjust steering using provided `YawController`
