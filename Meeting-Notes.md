@@ -1,7 +1,14 @@
-Meeting: 6th Sep
-Andriy creates a pull request for first working way point follower
-Andriy provides links to the training data got from Udacity Slack channels
-Setup develop environment
+Meeting: 6th Sep  
+* Andriy creates a pull request for first working way point follower
+* Andriy provides links to the training data got from Udacity Slack channels
+* Everyone sets up develop environment
+* Picks one task each person
+  ** Waypoint updater v1
+  ** Steering control
+  ** Velocity conrtol
+  ** Traffic light detection
+* Propose following google python style https://google.github.io/styleguide/pyguide.html
+
 
 
 1st Meeting: Monday Sept 4th:
