@@ -1,10 +1,12 @@
 # Task List
 
 - [ ] Waypoint Updater v1
+  - [ ] Subscribe to /base_waypoints
   - [ ] Find closest waypoint
   - [ ] Find next waypoint
   - [ ] Publish `final_waypoints`
 - [ ] Drive by Wire (dbw) Node
+  - [ ] Subscribe to /twist_cmd
   - [ ] Compute CTE
   - [ ] Compute steering using provided `PID` controller
   - [ ] Adjust steering using provided `YawController`
