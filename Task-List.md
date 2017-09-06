@@ -28,12 +28,24 @@
   - [ ] Publish constant `throttle` to make the car move
   - [ ] Compute `throttle` using PID controller
 - [ ] TL Classifier Node
-  - [ ] Implement and train TL classifier
+  - [ ] Data collection
+  - [ ] Classifier design
+  - [ ] Split training and test set
+  - [ ] Implement and train TL classifier on training set
+  - [ ] Verify TL classifier on test set
   - [ ] Publish next red TL waypoint to `traffic_waypoint`
 - [ ] Waypoint Updater v2
   - [ ] Subscribe to `traffic_waypoint`
   - [ ] Adjust target linear velocity based on TL
+  - [ ] Publish /final_waypoints
   - [ ] Modify DBW node to break and come to a complete stop on red light
+- [ ] Integration Test
+  - [ ] Test vehicle driving in simulator
+        - [ ] Verify vehicle can drive in simulator by following traffic light
+              - [ ] Vehicle can drive in a constant velocity 5m/s when traffic light is green
+              - [ ] Vehicle can correctly recognize red traffic light when approaching
+              - [ ] Vehicle can fully stop in front of traffic light
+        - [ ] Verify TL classifier in real world data provided by udacity
 
 # System Design
 _Note: diagram doesn't have TL stuff yet_
