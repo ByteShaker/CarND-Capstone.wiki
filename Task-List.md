@@ -8,17 +8,17 @@
 - [ ] Drive by Wire (dbw) Node
   - [ ] Subscribe to /final_waypoints, /vehicle/current_velocity and /vehicle/dbw_enabled
   - [ ] Steering control using PID   
-        - [ ] Calculate steering angle based on CTE
-        - [ ] Publish /vehicle/steering_cmd
-        - [ ] Lane keeping test
+        - [ ] Calculate steering angle based on CTE  
+        - [ ] Publish /vehicle/steering_cmd  
+        - [ ] Lane keeping test  
   - [ ] Velocity control
         - [ ] Calculate "throttle" and "brake" pedal position based on desired velocity
         - [ ] Publish /vehicle/throttle_cmd or /vehicle/brake_cmd
         - [ ] Constant velocity control test
-              - [ ] constant 5m/s
+              - [ ] constant 5m/s  
         - [ ] Velocity step response test
-              - [ ] from 5m/s to 0m/s
-              - [ ] from 0m/s to 5m/s
+              - [ ] from 5m/s to 0m/s  
+              - [ ] from 0m/s to 5m/s  
   - [ ] Reset controllers when drive-by-wire system is not enabled
   - [ ] Compute CTE
   - [ ] Compute steering using provided `PID` controller
