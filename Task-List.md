@@ -1,17 +1,17 @@
 # Task List
 
 - [ ] Waypoint Updater v1
-  - [ ] Subscribe to /base_waypoints
-  - [ ] Find closest waypoint
-  - [ ] Find next waypoint
-  - [ ] Publish `final_waypoints`
+  - [ ] Subscribe to /base_waypoints {Miha, }
+  - [ ] Find closest waypoint {Miha, }
+  - [ ] Find next waypoint {Miha, }
+  - [ ] Publish `final_waypoints` {Miha, }
 - [ ] Drive by Wire (dbw) Node
-  - [ ] Subscribe to /final_waypoints, /vehicle/current_velocity and /vehicle/dbw_enabled
+  - [ ] Subscribe to /final_waypoints, /vehicle/current_velocity and /vehicle/dbw_enabled {Miha, 
   - [ ] Steering control using PID   
     - [ ] Calculate steering angle based on CTE  
     - [ ] Publish /vehicle/steering_cmd  
     - [ ] Lane keeping test  
-  - [ ] Velocity control  
+  - [ ] Velocity control {Miha, }
     - [ ] Calculate "throttle" and "brake" pedal position based on desired velocity  
     - [ ] Publish /vehicle/throttle_cmd or /vehicle/brake_cmd  
     - [ ] Constant velocity control test  
@@ -24,8 +24,8 @@
   - [ ] Compute steering using provided `PID` controller
   - [ ] Adjust steering using provided `YawController`
   - [ ] Publish `steer`
-  - [ ] Publish constant `throttle` to make the car move
-  - [ ] Compute `throttle` using PID controller
+  - [ ] Publish constant `throttle` to make the car move {Miha, }
+  - [ ] Compute `throttle` using PID controller {Miha, }
 - [ ] TL Classifier Node
   - [ ] Data collection
   - [ ] Classifier design
