@@ -1,3 +1,16 @@
+Meeting: 9th Sep
+* Task Assignment:
+  - Andriy and Miha work on way point follower
+  - Andriy works on steering control
+  - Mihi works on velocity control
+  - Friedrich, Thomas and Lei work on traffic light detection
+* Action Iterm:
+  - Andriy update improvement on way point follower and path planning
+  - Andriy push first working steering controller
+  - Lei prepares data set for traffic light detection
+  - Lei proposes solution of traffic light detection
+  - Lei proposes a CNN architect for traffic light detection
+
 Meeting: 6th Sep  
 * Andriy creates a pull request for first working way point follower
 * Andriy provides links to the training data got from Udacity Slack channels
