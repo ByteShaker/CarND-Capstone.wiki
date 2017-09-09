@@ -8,4 +8,4 @@ Proposal by Lei
     3. Traffic light classifier takes entire image as input and output the state of the traffic light   
     4. Stop traffic light classification when vehicle passed that traffic light   
   Note:   
-    i) Choose distance_to_classifier_traffic_light_threshold such that vehicle will be able to stop in time and image got from simulator has enough pixels for traffic lights   
+    i) Choose distance_to_classifier_traffic_light_threshold such that vehicle will be able to stop in time and image got from simulator has enough pixels for traffic lights in that distance  
