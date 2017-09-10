@@ -33,7 +33,7 @@
               ** /vehicle/traffic_lights  
               ** /image_raw  
         - [ ] Find next traffic light and distance to next traffic light given /current_pose  
-        - [ ] Extract image and label from rosbag that we recorded. Save image and create csv file meta data in it. Csv format is:  
+        - [ ] Extract image and label from rosbag that we recorded. Save image and create csv file with meta data in it. Csv format is:  
               ** image_name,next_traffic_light_index,distance_to_next_traffic_light,traffic_light_state  
   - [ ] Classifier design
   - [ ] Split training and test set
