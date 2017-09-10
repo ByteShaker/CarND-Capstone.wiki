@@ -27,7 +27,14 @@
   - [ ] Publish constant `throttle` to make the car move {Miha, }
   - [ ] Compute `throttle` using PID controller {Miha, }
 - [ ] TL Classifier Node
-  - [ ] Data collection
+  - [ ] Data collection   
+        - [ ] Manually drive vehicle to follow current lane in simulator and collector log data in rosbag. Let's start with 2 hours data. Topics interested are   
+              ** /current_pose  
+              ** /vehicle/traffic_lights  
+              ** /image_raw  
+        - [ ] Find next traffic light and distance to next traffic light given /current_pose  
+        - [ ] Extract image and label from rosbag that we recorded. Save image and create csv file meta data in it. Csv format is:  
+              ** image_name,next_traffic_light_index,distance_to_next_traffic_light,traffic_light_state  
   - [ ] Classifier design
   - [ ] Split training and test set
   - [ ] Implement and train TL classifier on training set
