@@ -1,16 +1,16 @@
 # Task List
 
-- [ ] Waypoint Updater v1
-  - [ ] Subscribe to /base_waypoints {Miha, }
-  - [ ] Find closest waypoint {Miha, }
-  - [ ] Find next waypoint {Miha, }
-  - [ ] Publish `final_waypoints` {Miha, }
+- [x] Waypoint Updater v1
+  - [x] Subscribe to /base_waypoints {Miha, Andriy}
+  - [x] Find closest waypoint {Miha, Andriy}
+  - [x] Find next waypoint {Miha, Andriy}
+  - [x] Publish `final_waypoints` {Miha, Andriy}
 - [ ] Drive by Wire (dbw) Node
-  - [ ] Subscribe to /final_waypoints, /vehicle/current_velocity and /vehicle/dbw_enabled {Miha, 
-  - [ ] Steering control using PID   
-    - [ ] Calculate steering angle based on CTE  
-    - [ ] Publish /vehicle/steering_cmd  
-    - [ ] Lane keeping test  
+  - [x] Subscribe to /final_waypoints, /vehicle/current_velocity and /vehicle/dbw_enabled {Miha, Andriy}
+  - [x] Steering control using PID {Miha, Andriy}
+    - [x] Calculate steering angle based on CTE {Miha, Andriy}
+    - [x] Publish /vehicle/steering_cmd {Miha, Andriy}
+    - [x] Lane keeping test {Miha, Andriy}
   - [ ] Velocity control {Miha, }
     - [ ] Calculate "throttle" and "brake" pedal position based on desired velocity  
     - [ ] Publish /vehicle/throttle_cmd or /vehicle/brake_cmd  
@@ -20,12 +20,10 @@
       - [ ] from 5m/s to 0m/s    
       - [ ] from 0m/s to 5m/s    
   - [ ] Reset controllers when drive-by-wire system is not enabled  
-  - [ ] Compute CTE
-  - [ ] Compute steering using provided `PID` controller
-  - [ ] Adjust steering using provided `YawController`
-  - [ ] Publish `steer`
-  - [ ] Publish constant `throttle` to make the car move {Miha, }
-  - [ ] Compute `throttle` using PID controller {Miha, }
+  - [x] Compute CTE {Andriy}
+  - [x] Adjust steering using provided `YawController` {Andriy}
+  - [x] Publish constant `throttle` to make the car move {Andriy}
+  - [ ] Compute `throttle` using PID controller {Miha, Andriy}
 - [ ] TL Classifier Node
   - [ ] Data collection   
         - [ ] Manually drive vehicle to follow current lane in simulator and collector log data in rosbag. Let's start with 2 hours data. Topics interested are   
