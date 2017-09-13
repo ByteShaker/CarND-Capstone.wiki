@@ -1,3 +1,9 @@
+Meeting: 13th Sep
+- Thomas to create Data recording pipeline for traffic light detection
+- Thomas create Data generation pipeline for traffic light detection
+- Andriy to finish steering control(fix bug)
+- Andriy to syncup with Miha on velocity control
+
 Meeting: 9th Sep
 * Task Assignment:
   - Andriy and Miha work on way point follower
