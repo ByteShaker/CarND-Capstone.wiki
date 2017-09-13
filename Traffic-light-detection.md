@@ -16,7 +16,7 @@ python script that records /image_color, /base_waypoints, /current_pose, /traffi
 
 **Data generation pipeline**    
 Take data recorded in "Data recording pipeline" as input, parse and synchronize all the messages to extract images and ground truth labels    
-**Workflow:**    
+**Workflow:**
 1. Load rosbag recorded with Data recording pipeline    
 2. Parse all topics and synchronize messages to create TrafficLightDetectionFrame. TrafficLightDetectionFrame     contains timestamp, base_waypoints, current_pose, traffic_waypoint, image and traffic_lights_state    
 3. Calculate next traffic light index using current_pose, base_waypoints and traffic_waypoints    
