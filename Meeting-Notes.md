@@ -1,3 +1,13 @@
+Meeting: 16th Sep
+@tho will commit the data collection pipe line and data generation pipe line to github
+@tho will write documents/instructions for those pipelines
+@lei will review tho’s pipeline and do data collection in simulator
+@lei will propose a neural net structure and training/validation pipeline
+@andriy will keep working on steering control
+
+[9:26] 
+@andriy will keep working on steering control
+
 Meeting: 13th Sep
 - Thomas to create Data recording pipeline for traffic light detection
 - Thomas create Data generation pipeline for traffic light detection
