@@ -7,7 +7,7 @@ The script **genbag** can also used to generate the bag file. Use command 'genba
 
 We actually only need to use message from three topics: /current_pose, /image_color and /vehicle/traffic_lights. To capture only these three topics, use following command:
 
-    rosbag -O <bag file name> /current_pose, /image_color /vehicle/traffic_lights
+    rosbag -O <bag file name> /current_pose, /base_waypoints, /image_color /vehicle/traffic_lights
 
 ## Bag file extraction
 
