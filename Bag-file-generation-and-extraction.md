@@ -3,7 +3,7 @@ The bag file basically record messages form topics. In our case we want to captu
 
     rosbag -O <bag file name> -a
 
-The script **genbag** can also used to generate the bag file. Use command 'genbag <bag file name>' to do the same thing.
+The script **genbag** can also used to generate the bag file. Use command 'genbag bag_file_name' to do the same thing.
 
 We actually only need to use message from three topics: /current_pose, /image_color and /vehicle/traffic_lights. To capture only these three topics, use following command:
 
