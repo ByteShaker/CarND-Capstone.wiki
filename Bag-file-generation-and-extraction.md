@@ -11,7 +11,7 @@ We actually only need to use message from three topics: /current_pose, /image_co
 
 ## Bag file extraction
 
-This bag parser (/scripts/parse_bag.py') is used to parsing bag file recorded from driving car simulator. Following are steps to use this utility:
+This bag parser (**scripts/parse_bag.py**) is used to parsing bag file recorded from driving car simulator. Following are steps to use this utility:
 
     1. Use catkin_make and source devel/setup.bash to setup running environment.
     2. Name the bag file to be 'sim_drive.bag' (or modify the python script to open your file)
@@ -22,4 +22,4 @@ It will extract all camera images to images/ folder. A CSV file name tldf.csv wi
 
     image_name,traffic_light_id,distance_to_closest_traffic_light,traffic_light_state
 
-Note: images in bag file should be in 'rgb8' format. Modified line 182 in 'styx/bridge.py' to use 'rgb8' instead of 'passthrough'
+Note: images in bag file should be in **rgb8** format. Modified line 182 in **styx/bridge.py** to use **rgb8** instead of 'passthrough'
