@@ -18,5 +18,8 @@ This bag parser (scripts/parse_bag.py) is used to parsing bag file recorded from
     3. Create a folder 'images' for saving all images
     4. Run command 'rosrun bag_parser parse_bag.py'
 
-It will extract all camera images to images/ folder. A CSV file name tldf.csv will be generated. Each row in the CSV file contain 'image_name,traffic_light_id,distance_to_closest_traffic_light,traffic_light_state'.
+It will extract all camera images to images/ folder. A CSV file name tldf.csv will be generated. Each row in the CSV file contain:
+
+    image_name,traffic_light_id,distance_to_closest_traffic_light,traffic_light_state'
+
 Note: images in bag file should be in 'rgb8' format. Modified line 182 in styx/bridge.py to use 'rgb8' instead of 'passthrough'
