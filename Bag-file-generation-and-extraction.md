@@ -1,7 +1,7 @@
 ## Generate bag file
 The bag file basically record messages form topics. In our case we want to capture messages from simulator. The simple way is to capture all messages. Here is a command:
 
-    rosbag -O <bag file name> -a
+    rosbag record -O <bag file name> -a --buffsize=0
 
 The script **genbag** can also used to generate the bag file. Use command 'genbag bag_file_name' to do the same thing.
 
