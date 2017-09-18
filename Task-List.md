@@ -37,7 +37,7 @@
   - [ ] Split training and test set
   - [ ] Implement and train TL classifier on training set
   - [ ] Verify TL classifier on test set
-  - [ ] Publish next red TL waypoint to `traffic_waypoint`
+  - [x] Implement process_traffic_lights, publish next red 'traffic_waypoint' to waypoint updater (Thomas)
 - [ ] Waypoint Updater v2
   - [ ] Subscribe to `traffic_waypoint`
   - [ ] Adjust target linear velocity based on TL
