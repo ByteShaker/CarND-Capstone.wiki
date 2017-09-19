@@ -1,5 +1,6 @@
 Meeting: 18th Sep (traffic light detection)   
 @Friedrich will merge updates from udacity/master   
+@Friedrich and @thomas will create a mock traffic light detection to unblock @andriy and @miha   
 @lei will modify bridge.py to give image and traffic light msg timestamp in the header in lei/bag_parser branch   
 @thomas will update distance to traffic light method to use intersection position in config file instead of traffic light position in /vehicle/traffic_lights msg. And push this update to lei/bag_parser branch   
 @thomas will add DISTANCE_TO_TRAFFIC_LIGHT_LOWER_BOUND and DISTANCE_TO_TRAFFIC_LIGHT_UPPER_BOUND in parse_bag_lei.py in lei/bag_parser branch. Only the image and label within [DISTANCE_TO_TRAFFIC_LIGHT_LOWER_BOUND, DISTANCE_TO_TRAFFIC_LIGHT_UPPER_BOUND] will be generated into dataset for training and validation   
