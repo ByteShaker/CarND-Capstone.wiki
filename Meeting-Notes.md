@@ -1,9 +1,18 @@
-Meeting: 16th Sep
-@tho will commit the data collection pipe line and data generation pipe line to github
-@tho will write documents/instructions for those pipelines
-@lei will review tho’s pipeline and do data collection in simulator
-@lei will propose a neural net structure and training/validation pipeline
-@andriy will keep working on steering control
+Meeting: 18th Sep (traffic light detection)   
+@Friedrich will merge updates from udacity/master   
+@lei will modify bridge.py to give image and traffic light msg timestamp in the header in lei/bag_parser branch   
+@thomas will update distance to traffic light method to use intersection position in config file instead of traffic light position in /vehicle/traffic_lights msg. And push this update to lei/bag_parser branch   
+@thomas will add DISTANCE_TO_TRAFFIC_LIGHT_LOWER_BOUND and DISTANCE_TO_TRAFFIC_LIGHT_UPPER_BOUND in parse_bag_lei.py in lei/bag_parser branch. Only the image and label within [DISTANCE_TO_TRAFFIC_LIGHT_LOWER_BOUND, DISTANCE_TO_TRAFFIC_LIGHT_UPPER_BOUND] will be generated into dataset for training and validation   
+@lei will create a pull request to merge lei/bag_parser branch with ByteShaker/master
+@andriy and @miha will provide DISTANCE_TO_TRAFFIC_LIGHT_UPPER_BOUND closer than which traffic light detection should be functional
+@friedrich and @thomas will work on the training pipeline
+
+Meeting: 16th Sep   
+@tho will commit the data collection pipe line and data generation pipe line to github   
+@tho will write documents/instructions for those pipelines   
+@lei will review tho’s pipeline and do data collection in simulator   
+@lei will propose a neural net structure and training/validation pipeline   
+@andriy will keep working on steering control   
 
 [9:26] 
 @andriy will keep working on steering control
