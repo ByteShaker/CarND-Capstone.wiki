@@ -1,9 +1,12 @@
 Meeting: 23rd Sep (traffic light detection)
 Short discussion about the designed architecture for the NN. different approaches to be tried.
 Udacity might have changed the distance to trafficlight message to sth like distance to stopline, which should be around 25meters different.
-@lei: Generate Images from collected training data (0-50meters distance to traffic light). And Share those over Google Drive. Please also add images with no traffic light at all.
-@lei, thomas, friedrich: Work parallel with almost the same architecture of CNN to test parameters.
-@friedrich: check udacity master for changes and pull if needed.
+@lei: Generate Images from collected training data (0-50meters distance to traffic light). And Share those over Google Drive. Please also add images with no traffic light at all.   
+
+@lei, thomas, friedrich: Work parallel with almost the same architecture of CNN to test parameters.   
+
+@friedrich: check udacity master for changes and pull if needed.   
+
 
 Meeting: 18th Sep (traffic light detection)   
 @Friedrich will merge updates from udacity/master   
