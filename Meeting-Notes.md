@@ -1,3 +1,8 @@
+Meeting 27th Sep   
+@andriy and @miha will commit all the features in master and have the vehicle running well with mocked traffic light detector     
+@Freidrich @thomas and @lei will run simulator in manual mode and test traffic light detection accuracy in action     
+@all will assemble at Saturday meeting and start system integration for 2 hours together      
+
 Meeting: 23rd Sep (traffic light detection)
 Short discussion about the designed architecture for the NN. different approaches to be tried.
 Udacity might have changed the distance to trafficlight message to sth like distance to stopline, which should be around 25meters different.   
